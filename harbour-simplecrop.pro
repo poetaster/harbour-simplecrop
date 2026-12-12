@@ -12,9 +12,7 @@
 # The name of your application
 TARGET = harbour-simplecrop
 
-CONFIG += sailfishapp
-
-SOURCES += src/harbour-simplecrop.cpp \
+CONFIG += sailfishapp_qml
 
 DISTFILES += qml/harbour-simplecrop.qml \
     qml/cover/CoverPage.qml \
@@ -65,16 +63,16 @@ HEADERS +=
 # INSTALLS += pil_static
 
 # include a static library
-equals(QT_ARCH, i386): {
-  python.files = lib/x86_32/*
-  DISTFILES += lib/PIL/x86_32/PIL/* \
-  message("!!!architecture x86 / 32bit detected!!!");
-}
-equals(QT_ARCH, arm): {
-  python.files = lib/arm32/*
-  DISTFILES += lib/arm32/PIL/* \
-  message("!!!architecture armv7hl detected!!!");
-}
+#equals(QT_ARCH, i386): {
+#  python.files = lib/x86_32/*
+#  DISTFILES += lib/PIL/x86_32/PIL/* \
+#  message("!!!architecture x86 / 32bit detected!!!");
+#}
+#equals(QT_ARCH, arm): {
+#  python.files = lib/arm32/*
+#  DISTFILES += lib/arm32/PIL/* \
+#  message("!!!architecture armv7hl detected!!!");
+#}
 
-python.path = "/usr/share/harbour-simplecrop/lib"
-INSTALLS += python
+#python.path = "/usr/share/harbour-simplecrop/lib"
+#INSTALLS += python
